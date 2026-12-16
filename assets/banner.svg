@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#a5b4fc" />
+    </linearGradient>
+    <linearGradient id="streamGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="streamGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="20" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Glowing Orbs (Background) -->
+  <circle cx="180" cy="70" r="110" fill="#38bdf8" opacity="0.12" filter="url(#glow)">
+    <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.10;0.18;0.10" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1020" cy="250" r="130" fill="#8b5cf6" opacity="0.14" filter="url(#glow)">
+    <animate attributeName="cx" values="1020;970;1020" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.12;0.20;0.12" dur="7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Data Flow Streams (Background) -->
+  <g opacity="0.55">
+    <path d="M -50 65 Q 300 20 600 65 T 1250 65" fill="none" stroke="url(#streamGrad1)" stroke-width="2" stroke-dasharray="12 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M -50 260 Q 300 300 600 260 T 1250 260" fill="none" stroke="url(#streamGrad2)" stroke-width="2" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite" />
+    </path>
+    <circle r="4" fill="#38bdf8">
+      <animateMotion path="M -50 65 Q 300 20 600 65 T 1250 65" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle r="4" fill="#c084fc">
+      <animateMotion path="M -50 260 Q 300 300 600 260 T 1250 260" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Layer: Title & Subtitle (Always Visible) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome Data Staging &amp; Ingestion
+    </text>
+    <text x="600" y="182" font-size="19" font-weight="400" fill="#cbd5e1" letter-spacing="0.3">
+      Curated List of SaaS Platforms &amp; Open-Source ELT, CDC &amp; Streaming Projects
+    </text>
+    <text x="600" y="218" font-size="14" font-weight="500" fill="#38bdf8" letter-spacing="1.2">
+      MICRO-BATCH • STREAMING INGESTION • CHANGE DATA CAPTURE • LAKEHOUSE STAGING
+    </text>
+  </g>
+</svg>
