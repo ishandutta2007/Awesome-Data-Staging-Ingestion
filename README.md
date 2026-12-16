@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Snowflake Snowpipe & Snowpipe Streaming](https://snowflake.com)**  
-
-  Serverless, continuous data ingestion service automatically loading micro-batches from cloud object stages (S3/GCS/ADLS) and streaming rows directly into Snowflake tables via low-latency APIs.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Managed ELT data ingestion leader offering 500+ automated, zero-maintenance connectors syncing SaaS apps, ERPs, and databases into cloud warehouse staging schemas.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Hosted edition of the open-source ELT platform featuring 400+ pre-built connectors, AI-assisted Connector Builder, Change Data Capture (CDC), and flat-rate capacity pricing.
-
-
-
-- **[AWS Glue](https://amazon.com)**  
-
-  Serverless data integration and ETL service uniting automated schema crawlers, Apache Spark/Ray ingestion jobs, streaming ETL, and AWS Glue Data Catalog staging.
-
-
-
-- **[Oracle Cloud Infrastructure (OCI) Data Integration & GoldenGate](https://oracle.com)**  
-
-  Enterprise data ingestion, real-time CDC replication, and staging pipeline suite loading operational databases and object storage into Oracle Autonomous Data Warehouse.
-
-
-
-- **[Estuary Flow](https://estuary.dev)**  
-
-  Real-time DataOps and streaming ELT platform uniting sub-second CDC database capture, SaaS API connectors, and continuous cloud warehouse materialization.
-
-
-
-- **[Hevo Data](https://hevodata.com)**  
-
-  No-code automated data pipeline platform providing 150+ plug-and-play connectors, real-time CDC streaming, schema drift handling, and staging-to-warehouse loading.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native data ingestion and transformation platform combining visual ELT staging pipelines, SaaS connectors, and pushdown SQL orchestration.
-
-
-
-- **[RudderStack Cloud](https://rudderstack.com)**  
-
-  Warehouse-native Customer Data Platform streaming real-time behavioral web, mobile, and server events directly into Snowflake, Databricks, BigQuery, and S3 staging tables.
-
-
-
-- **[Stitch (by Qlik)](https://stitchdata.com)**  
-
-  Developer-friendly cloud ETL ingestion service built on the open-source Singer specification for rapidly replicating SaaS and database sources into analytical staging schemas.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Glue](https://amazon.com)** | Serverless data integration and ETL service uniting automated schema crawlers, Apache Spark/Ray ingestion jobs, streaming ETL, and AWS Glue Data Catalog staging. | $0.44 per DPU-hour (standard Spark ETL/crawlers; 1-min min for jobs, 10-min min for crawlers) | Free forever Data Catalog: 1M objects stored & 1M requests/month (DPU compute not included in free tier) | ~$2.3T+ Market Cap (Amazon); ~$100B+ AWS Annual Revenue |
+| **[Oracle Cloud Infrastructure (OCI) Data Integration & GoldenGate](https://oracle.com)** | Enterprise data ingestion, real-time CDC replication, and staging pipeline suite loading operational databases and object storage into Oracle Autonomous Data Warehouse. | Pay-as-you-go OCPU hourly consumption (OCI Data Integration & OCI GoldenGate) | 30-day free trial with $300 in cloud credits; GoldenGate Free available forever for databases <= 20 GB | ~$450B+ Market Cap; ~$53B+ Annual Revenue |
+| **[Snowflake Snowpipe & Snowpipe Streaming](https://snowflake.com)** | Serverless, continuous data ingestion service automatically loading micro-batches from cloud object stages (S3/GCS/ADLS) and streaming rows directly into Snowflake tables via low-latency APIs. | $2.00 per credit (Standard Edition; $3.00 Enterprise, $4.00 Business Critical) | 30-day free trial with $400 in free credits (no credit card required) | ~$55B+ Market Cap; ~$3.4B+ Annual Revenue |
+| **[Fivetran](https://fivetran.com)** | Managed ELT data ingestion leader offering 500+ automated, zero-maintenance connectors syncing SaaS apps, ERPs, and databases into cloud warehouse staging schemas. | Standard Plan starts at ~$500 per 1M MAR ($5/month minimum per active connection) | Free forever up to 500,000 MAR/month, 3,500 Activations MAR, & 5,000 MMR; plus 14-day free trial | ~$5.6B–$5.87B Valuation (~$300M+ standalone ARR; ~$600M+ combined post-merger) |
+| **[Stitch (by Qlik)](https://stitchdata.com)** | Developer-friendly cloud ETL ingestion service built on the open-source Singer specification for rapidly replicating SaaS and database sources into analytical staging schemas. | Standard Plan starts at $100/month for 5M rows/month (1 destination, 10 sources, 5 users) | 14-day free trial with unlimited rows and full integration access (no credit card required) | ~$3B+ Valuation (Qlik, Thoma Bravo); ~$650M–$750M+ Annual Revenue |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native data ingestion and transformation platform combining visual ELT staging pipelines, SaaS connectors, and pushdown SQL orchestration. | Consumption-based credits (~1 credit/task hr orchestration, ~3/hr transformation); Teams starts ~$15,000/year | 14-day free trial with 500 free usage credits (no credit card required) | ~$1.5B Valuation; ~$90M–$99M Est. ARR |
+| **[Airbyte Cloud](https://airbyte.com)** | Hosted edition of the open-source ELT platform featuring 400+ pre-built connectors, AI-assisted Connector Builder, Change Data Capture (CDC), and flat-rate capacity pricing. | Standard Plan starts at $20/month (includes 5 credits/month; $5 per additional credit) | 14-day free trial with 400 trial credits (no credit card required); Airbyte Core self-hosted is free forever | ~$1.5B Valuation; ~$10M–$20M Est. Annual Revenue |
+| **[Hevo Data](https://hevodata.com)** | No-code automated data pipeline platform providing 150+ plug-and-play connectors, real-time CDC streaming, schema drift handling, and staging-to-warehouse loading. | Starter Plan starts at $265/month billed annually ($299/month monthly) for 5M events/month | Free forever up to 1M events/month (1-hour sync, 5 users, free sources only); 14-day free trial on paid tiers | ~$417M–$583M Est. Valuation; ~$44M–$47M Est. ARR |
+| **[RudderStack Cloud](https://rudderstack.com)** | Warehouse-native Customer Data Platform streaming real-time behavioral web, mobile, and server events directly into Snowflake, Databricks, BigQuery, and S3 staging tables. | Growth Plan starts at $265/month for 1M events/month | Free forever up to 10,000 events/month; plus 30-day Growth trial (25M cumulative events) | ~$134M–$188M Est. Valuation; ~$16M–$32M Est. ARR |
+| **[Estuary Flow](https://estuary.dev)** | Real-time DataOps and streaming ELT platform uniting sub-second CDC database capture, SaaS API connectors, and continuous cloud warehouse materialization. | Cloud Pay-as-you-go at $0.50 per GB moved + $100/month per connector instance (first 6) | Free forever Developer tier up to 10 GB/month and 2 connector instances (no credit card required) | ~$68M Valuation; ~$1M–$5M Est. Annual Revenue |
 
 
 
